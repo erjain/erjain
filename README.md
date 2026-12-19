@@ -1,6 +1,7 @@
 # Hi, I'm Tarun Jain 👋
 
 **Senior Architect · Technical Program, Cloud & Agentic AI Delivery**
+
 Azure · .NET · GenAI · 14+ years building and shipping enterprise software across US, EU and India teams.
 
 ---
